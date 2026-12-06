@@ -1,15 +1,15 @@
 {
-  "_doc": "near.by category icons. 24x24 viewBox, stroke = currentColor. Elements with class 'f' are the tinted fill layer. 'tile' is the gradient used when a business has no photo.",
+  "_doc": "PowHour category icons. 24x24 viewBox, stroke = currentColor. Elements with class 'f' are the tinted fill layer. 'tile' is the gradient used when a business has no photo.",
   "families": {
     "drinks": {
-      "from": "#ff7a45",
+      "from": "#e5604a",
       "to": "#b3245c",
-      "ink": "#fff4ec"
+      "ink": "#fcefec"
     },
     "food": {
       "from": "#ffb347",
-      "to": "#e8542a",
-      "ink": "#fff8ee"
+      "to": "#c93f2a",
+      "ink": "#f4f8fc"
     },
     "wellness": {
       "from": "#3fd0b6",
